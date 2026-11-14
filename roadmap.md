@@ -1,4 +1,5 @@
 # Reconstruction — tâches en cours
+- [ ] Compléter les profils Acheteur, Vétérinaire et Administrateur pendant l’attente des relevés réels et des emails.
 - [x] Vérifier le compte Agriculteur de test et sa validation administrative.
 - [x] Protéger les coordonnées personnelles (vérifié : un membre ne voit que son propre profil, annuaire sans adresse).
 - [x] Ajouter rendement par parcelle et budget de production persisté.
